@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>مركز 6/6 للعيون</title>
+  <title>مركز 6/6 للعيون والليزك</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -318,6 +318,81 @@
         font-size: 18px;
       }
     }
+
+    /* نصوص وسائل الدفع */
+
+    .pay-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .pay-name {
+      font-family: 'Changa', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: #092d68;
+      margin-top: 10px;
+    }
+
+    .pay-detail {
+      font-family: 'Changa', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: #183957;
+      margin-top: 4px;
+      line-height: 1.5;
+    }
+
+    .pay-value {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+      user-select: text;
+      -webkit-user-select: text;
+      overflow-wrap: anywhere;
+    }
+
+    .pay-note {
+      font-family: 'Changa', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: #4a6482;
+      margin-top: 6px;
+      line-height: 1.5;
+      max-width: 170px;
+    }
+
+    .payment-grid {
+      align-items: start;
+      gap: 12px;
+    }
+
+    .after-pay {
+      font-family: 'Changa', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      color: #183957;
+      margin: -12px 20px 10px;
+      line-height: 1.6;
+    }
+
+    .whatsapp-button {
+      margin: 24px auto 24px;
+    }
+
+    .hero-after {
+      margin-top: 28px;
+      border-radius: 20px;
+    }
+
+    @media (max-width: 380px) {
+      .brand-name { font-size: 25px; }
+      .pay-name { font-size: 17px; }
+      .pay-detail { font-size: 14px; }
+      .pay-note { font-size: 12px; max-width: 150px; }
+    }
   </style>
 </head>
 
@@ -326,44 +401,67 @@
   <!-- الهيدر -->
 
   <header class="top-banner">
-    <h1 class="brand-name">مركز 6/6 للعيون</h1>
+    <h1 class="brand-name">مركز 6/6 للعيون والليزك</h1>
   </header>
+
+  <!-- وسائل الدفع -->
+
+  <h2 class="section-title payment-title">اختار طريقة الدفع</h2>
+
+  <section class="payment-grid">
+
+    <div class="pay-item">
+      <a
+        class="circle"
+        href="https://vf.eg/vfcash?id=mt&qrId=vZlyRr"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="فودافون كاش"
+      >
+        <img src="vodafone.png" alt="Vodafone Cash">
+      </a>
+      <div class="pay-name">فودافون كاش</div>
+      <div class="pay-detail">رقم المحفظة: <span class="pay-value">01018226300</span></div>
+    </div>
+
+    <div class="pay-item">
+      <a
+        class="circle"
+        href="https://ipn.eg/S/basha.grey/instapay/4ihKLN"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="إنستا باي"
+      >
+        <img src="instapay.png" alt="InstaPay">
+      </a>
+      <div class="pay-name">إنستاباي</div>
+      <div class="pay-detail">عنوان إنستاباي: <span class="pay-value">basha.grey</span></div>
+      <div class="pay-note">صفحة إنستاباي بتفتح إنجليزي، دوس على «العربية» فوق.</div>
+    </div>
+
+  </section>
 
   <!-- صورة المركز -->
 
   <img
-    class="hero-image"
-    src="background.png"
-    alt="مركز 6/6 للعيون"
+    class="hero-image hero-after"
+    src="background-small.jpg"
+    alt="مركز 6/6 للعيون والليزك"
   >
 
-  <!-- وسائل الدفع -->
+  <!-- واتساب -->
 
-  <h2 class="section-title payment-title">وسائل الدفع</h2>
+  <a
+    class="whatsapp-button"
+    href="https://wa.me/201018226300"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <img src="whatsapp.png" alt="WhatsApp">
+    <span>تواصل معنا عبر واتساب</span>
+  </a>
 
-  <section class="payment-grid">
-
-    <a
-      class="circle"
-      href="https://vf.eg/vfcash?id=mt&qrId=vZlyRr"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="فودافون كاش"
-    >
-      <img src="vodafone.png" alt="Vodafone Cash">
-    </a>
-
-    <a
-      class="circle"
-      href="https://ipn.eg/S/basha.grey/instapay/4ihKLN"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="إنستا باي"
-    >
-      <img src="instapay.png" alt="InstaPay">
-    </a>
-
-  </section>
+  <p class="after-pay">بعد ما تدفع، ابعت سكرين شوت على واتساب عشان نأكد العملية.</p>
 
   <!-- مواقع الفروع -->
 
@@ -385,7 +483,7 @@
 
         <div class="branch-text">
           <span class="branch-name">فرع المعصرة</span>
-          <span class="branch-description">عرض الموقع علي الخريطة  </span>
+          <span class="branch-description">عرض الموقع على الخريطة  </span>
         </div>
       </div>
 
@@ -406,7 +504,7 @@
 
         <div class="branch-text">
           <span class="branch-name">فرع الشوبك</span>
-          <span class="branch-description">عرض الموقع علي الخريطة  </span>
+          <span class="branch-description">عرض الموقع على الخريطة  </span>
         </div>
       </div>
 
@@ -414,18 +512,6 @@
     </a>
 
   </section>
-
-  <!-- واتساب -->
-
-  <a
-    class="whatsapp-button"
-    href="https://wa.me/201018226300"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <img src="whatsapp.png" alt="WhatsApp">
-    <span>تواصل معنا عبر واتساب</span>
-  </a>
 
   <!-- الفوتر -->
 
